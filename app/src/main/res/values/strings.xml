@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">VisionMate</string>
+    <string name="accessibility_service_description">VisionMate uses this service to detect volume key long-presses for SOS emergency alerts, even when the screen is off. Short volume presses continue to work normally for adjusting volume.</string>
+</resources>

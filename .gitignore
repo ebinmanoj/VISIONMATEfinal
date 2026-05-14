@@ -1,0 +1,38 @@
+# ===== Secrets & Local Config =====
+# NEVER commit real API keys or SDK paths
+local.properties
+*.keystore
+*.jks
+
+# ===== Internal / Development-only folders =====
+# These contain team-internal docs, raw device logs, and performance CSVs
+docs/
+testcase/
+
+# ===== IDE files =====
+# Keep only the .gitignore that git needs; exclude all other IDE state
+.idea/
+!.idea/.gitignore
+
+# ===== Android / Gradle build artefacts =====
+*.iml
+.gradle/
+/build
+/captures
+.externalNativeBuild
+.cxx
+**/build/
+
+# ===== Generated / compiled files =====
+*.ap_
+*.class
+*.dex
+*.apk
+*.aab
+*.ap
+
+# ===== OS junk =====
+.DS_Store
+Thumbs.db
+ehthumbs.db
+Desktop.ini

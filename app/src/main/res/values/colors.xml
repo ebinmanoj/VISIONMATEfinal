@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vm_background">#FF0D1117</color>
+    <color name="vm_surface">#FF161B22</color>
+    <color name="vm_card">#FF1C2333</color>
+    <color name="vm_card_variant">#FF21262D</color>
+    <color name="vm_border">#FF30363D</color>
+    <color name="vm_cyan">#FF00D4FF</color>
+    <color name="vm_teal">#FF00BFA5</color>
+    <color name="vm_text_primary">#FFE6EDF3</color>
+    <color name="vm_text_secondary">#FF8B949E</color>
+    <color name="vm_status_green">#FF3FB950</color>
+    <color name="vm_status_red">#FFF85149</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
